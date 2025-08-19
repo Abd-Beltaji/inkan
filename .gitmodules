@@ -1,0 +1,18 @@
+[submodule "inkan-key-management-module"]
+	path = inkan-key-management-module
+	url = git@github.com:Abd-Beltaji/inkan-key-management-module.git
+[submodule "inkan-key-management-interface"]
+	path = inkan-key-management-interface
+	url = git@github.com:Abd-Beltaji/inkan-key-management-interface.git
+[submodule "inkan-generation-server"]
+	path = inkan-generation-server
+	url = git@github.com:Abd-Beltaji/inkan-generation-server.git
+[submodule "inkan-generation-interface"]
+	path = inkan-generation-interface
+	url = git@github.com:Abd-Beltaji/inkan-generation-interface.git
+[submodule "inkan-verification-server"]
+	path = inkan-verification-server
+	url = git@github.com:Abd-Beltaji/inkan-verification-server.git
+[submodule "inkan-verification-interface"]
+	path = inkan-verification-interface
+	url = git@github.com:Abd-Beltaji/inkan-verification-interface.git
